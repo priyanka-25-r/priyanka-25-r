@@ -1,66 +1,53 @@
-<div align="center">
+![Priyanka R. • Frontend developer • React, JavaScript and UI design • Open to frontend roles](./assets/orbit.svg)
 
-# Priyanka Rajuthirumoorthy
+<p align="center">
+  <a href="https://priyanka-showcase-v1.lovable.app/"><b>Portfolio ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/-priyanka-moorthy/"><b>LinkedIn ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/priyanka-25-r?tab=repositories"><b>All repositories ↗</b></a>
+</p>
 
-**Frontend Developer · React & JavaScript**  
-B.E. Computer Science and Engineering · SNS College of Technology · 2027
+I'm **Priyanka Rajuthirumoorthy**, a Computer Science and Engineering student at **SNS College of Technology** in Coimbatore, graduating in 2027. I build responsive interfaces with React and JavaScript. I'm looking for frontend roles and internships in Coimbatore, Chennai, Bengaluru, or remotely.
 
-[Portfolio](https://priyanka-showcase-v1.lovable.app/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/-priyanka-moorthy/) &nbsp; · &nbsp; [All repositories](https://github.com/priyanka-25-r?tab=repositories)
-
-</div>
-
-I build responsive web apps that help people make decisions. In BriefReady, freelancers can trace a requirement back to a client's exact words. In ReAttempt AI, customers can check a delivery change before confirming it.
-
-**Open to frontend developer roles and internships** in Coimbatore, Chennai, Bengaluru, or remotely.
-
-## Selected projects
+## Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [BriefReady](https://github.com/priyanka-25-r/BriefReady)
+[![BriefReady • Node.js and Vercel](./assets/work-0.svg)](https://github.com/priyanka-25-r/BriefReady)
 
-Turns a client request into an editable brief. Freelancers can spot missing details, prepare follow-up questions, and export a PDF.
+Freelancers can turn a client message into an editable brief, trace each finding to the original text, and export a PDF. Built with Team Codex.
 
-`Node.js` `Vercel` · Team Codex
-
-[Try the demo ↗](https://briefready-codex.vercel.app/) · [Architecture](https://github.com/priyanka-25-r/BriefReady/blob/main/ARCHITECTURE.md)
+[Source code](https://github.com/priyanka-25-r/BriefReady) · [Live demo ↗](https://briefready-codex.vercel.app/) · [Architecture](https://github.com/priyanka-25-r/BriefReady/blob/main/ARCHITECTURE.md)
 
 </td>
 <td width="50%" valign="top">
 
-### [ReAttempt AI](https://github.com/priyanka-25-r/reattempt-ai)
+[![ReAttempt AI • JavaScript, Python and SQLite](./assets/work-1.svg)](https://github.com/priyanka-25-r/reattempt-ai)
 
-Simulates failed delivery follow-ups. A multilingual chat collects corrections and asks customers to confirm them before an update.
+A multilingual chat helps customers correct delivery details and confirm changes in a simulated delivery workflow.
 
-`JavaScript` `Python` `SQLite`
-
-[Explore the workflow ↗](https://github.com/priyanka-25-r/reattempt-ai#readme)
+[Source code](https://github.com/priyanka-25-r/reattempt-ai) · [Workflow](https://github.com/priyanka-25-r/reattempt-ai#readme)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [Developer portfolio](https://github.com/priyanka-25-r/priyanka-showcase-v1)
+[![Portfolio • React, TypeScript and Vite](./assets/work-2.svg)](https://github.com/priyanka-25-r/priyanka-showcase-v1)
 
-A responsive site bringing my projects, technical skills, and internship experience together in one place.
+A responsive portfolio where visitors can browse my projects, skills, and internship experience.
 
-`React` `TypeScript` `Vite`
-
-[Visit the site ↗](https://priyanka-showcase-v1.lovable.app/)
+[Source code](https://github.com/priyanka-25-r/priyanka-showcase-v1) · [Live site ↗](https://priyanka-showcase-v1.lovable.app/)
 
 </td>
 <td width="50%" valign="top">
 
-### [Sign language translator](https://github.com/priyanka-25-r/SIGN-LANGUAGE-TRANSLATOR)
+[![Sign to Speech • Python, MediaPipe and OpenCV](./assets/work-3.svg)](https://github.com/priyanka-25-r/SIGN-LANGUAGE-TRANSLATOR)
 
-A webcam prototype that recognizes a small set of hand gestures and converts them into text and speech.
+A webcam prototype recognizes a small set of hand gestures and converts them into text and speech.
 
-`Python` `MediaPipe` `OpenCV`
-
-[View the code ↗](https://github.com/priyanka-25-r/SIGN-LANGUAGE-TRANSLATOR)
+[Source code](https://github.com/priyanka-25-r/SIGN-LANGUAGE-TRANSLATOR)
 
 </td>
 </tr>
